@@ -2,12 +2,12 @@ public class Main {
     public static void main(String[] args) {
 
 //            Задача 1
-        int age = 20;
-        boolean adult = age < 18;
+        int age = 18;
+        boolean adult = age >= 18;
         if (adult) {
-            System.out.println("\nЕсли возраст человека равен " + age + ", то он не достиг совершеннолетия, нужно немного подождать");
-        } else {
             System.out.println("\nЕсли возраст человека равен " + age + ", то он совершеннолетний");
+        } else {
+            System.out.println("\nЕсли возраст человека равен " + age + ", то он не достиг совершеннолетия, нужно немного подождать");
         }
 
 //            Задача 2
@@ -20,8 +20,8 @@ public class Main {
         }
 
 //            Задача 3
-        int speed = 65;
-        boolean isFast = speed < 60;
+        int speed = 60;
+        boolean isFast = speed <= 60;
         if (isFast) {
             System.out.println("\nЕсли скорость " + speed + ", то можно ездить спокойно");
         } else {
@@ -29,16 +29,16 @@ public class Main {
         }
 
 //            Задача 4
-        int age1 = 22;
-        boolean howOld1 = age1 > 2 && age1 < 6;
+        int age1 = 25;
+        boolean howOld1 = age1 >= 2 && age1 <= 6;
         if (howOld1) {
             System.out.println("\nЕсли возраст человека равен " + age1 + ", то ему нужно ходить в детский сад");
         } else {
-            boolean howOld2 = age1 > 7 && age1 < 17;
+            boolean howOld2 = age1 >= 7 && age1 <= 17;
             if (howOld2) {
                 System.out.println("\nЕсли возраст человека равен " + age1 + ", то ему нужно ходить в школу");
             } else {
-                boolean howOld3 = age1 > 18 && age1 < 24;
+                boolean howOld3 = age1 >= 18 && age1 <= 24;
                 if (howOld3) {
                     System.out.println("\nЕсли возраст человека равен " + age1 + ", то ему нужно ходить в университет");
                 } else {
